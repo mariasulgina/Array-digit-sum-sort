@@ -1,7 +1,9 @@
 .DS_Store
 .vscode/
 /Specs/
-/Tests/
+/tests/in_*.txt
+/tests/run_tests.sh
+/tests/test.sh
 /Архив*.zip
 /run_tests.sh
 /test.sh
