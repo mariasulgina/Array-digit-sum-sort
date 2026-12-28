@@ -1,0 +1,17 @@
+.DS_Store
+.vscode/
+/Specs/
+/Tests/
+/Архив*.zip
+/run_tests.sh
+/test.sh
+/out.txt
+/output/
+/build/
+/app
+/unit_tests
+*.exe
+*.o
+*.obj
+*.a
+*.dSYM/
