@@ -1,0 +1,2 @@
+*.docx filter=lfs diff=lfs merge=lfs -text
+*.rsf filter=lfs diff=lfs merge=lfs -text
